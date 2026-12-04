@@ -1,70 +1,62 @@
-# Hi 👋 I'm Parvati
+# Hi 👋 I'm Parvati Agasar
 
-💻 Computer Science Student
-🌱 Currently learning **Java, React, Redux, HTML, CSS, JavaScript**
-🚀 Interested in **Frontend Development & Full Stack Development**
-🎯 Goal: Build real-world projects and grow as a software developer
+💻 Computer Science Engineering Graduate
+🌱 Interested in Java Development & Full Stack Development
+🚀 Passionate about building real-world applications
+🎯 Looking for entry-level software development opportunities
 
 ---
 
 ## 👩‍💻 About Me
 
-* 🔭 Working on React projects
-* 📚 Learning DSA and Java
-* 🌍 Open to internships and new opportunities
-* ⚡ Fun fact: I enjoy learning by building projects
+- 🔭 Working on full-stack development projects
+- 📚 Practicing Java and Data Structures & Algorithms
+- 🌍 Open to fresher opportunities
+- ⚡ I enjoy learning by building projects
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
+### Languages & Technologies
 
-* Java
-* JavaScript
-* HTML
-* CSS
+\<p>   \<img src="[https://skillicons.dev/icons?i=java,js,html,css](https://skillicons.dev/icons?i=java,js,html,css)" /> \</p>
 
 ### Frameworks & Libraries
 
-* React
-* Redux
+\<p>   \<img src="[https://skillicons.dev/icons?i=spring,react,redux,bootstrap](https://skillicons.dev/icons?i=spring,react,redux,bootstrap)" /> \</p>
 
-### Tools
+### Database & Tools
 
-* Git
-* GitHub
-* VS Code
-* Vite
+\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode,vite](https://skillicons.dev/icons?i=mysql,git,github,vscode,vite)" /> \</p>
 
 ---
 
 ## 📌 Featured Projects
 
-### Bank Management System
+### 🛒 SalesSavvy
 
-A simple banking application built for learning concepts.
+Full Stack E-Commerce Application using React.js, Spring Boot and MySQL.
 
-### React Redux App
+### 💻 LeetCode DSA Java
 
-Practice project using React and Redux state management.
+Java solutions for Data Structures and Algorithms problems.
 
-### Portfolio Website
+### ⚛️ React Projects
 
-Personal website to showcase projects.
+Practice projects using React components, routing and hooks.
 
----
+### 🌐 Portfolio Website
 
-## 📈 GitHub Stats
-
-(Add GitHub stats cards later)
+Personal portfolio showcasing my skills and projects.
 
 ---
 
 ## 📫 Connect With Me
 
-* GitHub: github.com/Parvati791
-* LinkedIn: Add your LinkedIn profile
+- 💼 LinkedIn: [https://linkedin.com/in/parvati-agasar-11450925a](https://linkedin.com/in/parvati-agasar-11450925a)
+- 💻 GitHub: [https://github.com/ParvatiAgasar](https://github.com/ParvatiAgasar)
+- 🌐 Portfolio: [https://graceful-gingersnap-5f84be.netlify.app](https://graceful-gingersnap-5f84be.netlify.app)
 
 ---
 
